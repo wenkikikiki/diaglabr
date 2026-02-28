@@ -1,0 +1,28 @@
+{
+  "rules": [
+    {
+      "id": "pcie_link_stability",
+      "bucket": "PCIe Link Stability",
+      "priority": 95,
+      "any": ["aer", "pcie bus error", "pcie error", "link down", "link retrain"]
+    },
+    {
+      "id": "gpu_driver_reset",
+      "bucket": "GPU/Driver Reset",
+      "priority": 90,
+      "any": ["gpu reset", "ring gfx timeout", "amdgpu", "xid", "drm hang"]
+    },
+    {
+      "id": "memory_cpu_reliability",
+      "bucket": "Memory/CPU Reliability",
+      "priority": 85,
+      "any": ["mce", "machine check", "edac", "ecc error", "cache hierarchy error"]
+    },
+    {
+      "id": "environment_gap",
+      "bucket": "Environment/Infra Gap",
+      "priority": 40,
+      "any": ["not installed", "unavailable", "permission", "not detected", "skip"]
+    }
+  ]
+}

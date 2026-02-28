@@ -1,0 +1,11 @@
+{
+  "default": {
+    "description": "Full diagnostics suite for qualification-style runs"
+  },
+  "customer-repro": {
+    "description": "Diagnostics plus repro bundle artifacts for issue handoff"
+  },
+  "quick": {
+    "description": "Short smoke profile for rapid host checks"
+  }
+}
